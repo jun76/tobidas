@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://tobidas.9rsgy78c9c.workers.dev/">Open the online builder</a>
   ·
-  <a href="https://tobidas-demo.9rsgy78c9c.workers.dev/">See a published example</a>
+  <a href="https://tobidas.jun1228909.workers.dev/">See a published example</a>
   ·
   <a href="./README.md">日本語</a>
 </p>
@@ -284,7 +284,7 @@ Two publishing formats are available:
 
 ## Sample projects
 
-[See Chasing the Forest Lantern in your browser](https://tobidas-demo.9rsgy78c9c.workers.dev/)
+[See Chasing the Forest Lantern in your browser](https://tobidas.jun1228909.workers.dev/)
 — `forest_lantern` exported from tobidas as a single HTML file and published.
 Experience the opening pages, pop-up depth, animation, and sound without installing anything.
 
