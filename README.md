@@ -7,9 +7,9 @@
 <p align="center"><strong>飛び出す絵本のようなWeb作品を、ブラウザで組み立てて公開する。</strong></p>
 
 <p align="center">
-  <a href="https://tobidas.9rsgy78c9c.workers.dev/">オンライン版を使う</a>
+  <a href="https://tobidas.jun1228909.workers.dev/">オンライン版を使う</a>
   ·
-  <a href="https://tobidas.jun1228909.workers.dev/">公開作例を見る</a>
+  <a href="https://tobidas-demo.jun1228909.workers.dev/">公開作例を見る</a>
   ·
   <a href="./README.en.md">English</a>
 </p>
@@ -25,7 +25,7 @@
 tobidasは、横開きの「飛び出す絵本風」Web作品を制作・再生するローカルファーストのビルダーです。
 完全に開いた見開きを編集すると、ページを開閉するときの紙面や部品の動きを自動で組み立てます。
 
-[tobidas.9rsgy78c9c.workers.dev](https://tobidas.9rsgy78c9c.workers.dev/) ですぐに使えます。
+[tobidas.jun1228909.workers.dev](https://tobidas.jun1228909.workers.dev/) ですぐに使えます。
 作品データや読み込んだ素材はブラウザ内で処理され、tobidasのサーバーへアップロードされません。
 このリポジトリをクローンして、自分の環境や静的ホスティングで運用することもできます。
 
@@ -56,7 +56,7 @@ tobidasは、横開きの「飛び出す絵本風」Web作品を制作・再生�
 
 ## オンライン版を使う
 
-1. [tobidas.9rsgy78c9c.workers.dev](https://tobidas.9rsgy78c9c.workers.dev/) をChromeまたはEdgeで開きます。
+1. [tobidas.jun1228909.workers.dev](https://tobidas.jun1228909.workers.dev/) をChromeまたはEdgeで開きます。
 2. 「絵本作品を編集」を選び、「新規作成」で作品を作るか、「開く」から「フォルダを開く」または「作品ZIPを開く」を選びます。
 3. 素材を読み込み、左の部品パネルから基本部品やカスタム部品を選んで、本の面をクリックして配置します。
 4. 右上の「再生」でページの開閉と演出を確認します。
@@ -169,7 +169,7 @@ tools.map((tool) => tool.name);
 
 | 利用場所                                             | ブラウザ側の有効化                                                        | 利用者の操作                                                                |
 | ---------------------------------------------------- | ------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| [公開Web版](https://tobidas.9rsgy78c9c.workers.dev/) | 対象Originとブラウザ向けのWebMCP Origin Trialトークンを配信HTMLへ組み込む | 対応するトークンがあるChrome・Edgeでは開くだけ。Firefoxはブラウザ設定を使う |
+| [公開Web版](https://tobidas.jun1228909.workers.dev/) | 対象Originとブラウザ向けのWebMCP Origin Trialトークンを配信HTMLへ組み込む | 対応するトークンがあるChrome・Edgeでは開くだけ。Firefoxはブラウザ設定を使う |
 | ローカルclone版                                      | Chrome・Edge・Firefoxで、それぞれ下記のWebMCP設定を有効化                 | 設定後にブラウザを再起動し、`http://localhost:5174/` を開く                 |
 | WebMCP非対応のブラウザ・AI環境                       | WebMCPは使わない                                                          | 標準ビルダーの意味付きDOM、ARIA、詳細操作を使う                             |
 
@@ -284,7 +284,7 @@ my-book/
 
 ## サンプル作品
 
-[Chasing the Forest Lanternをブラウザで見る](https://tobidas.jun1228909.workers.dev/)
+[Chasing the Forest Lanternをブラウザで見る](https://tobidas-demo.jun1228909.workers.dev/)
 — `forest_lantern`をtobidasから単一HTMLとして書き出して公開した作例です。
 インストールせず、そのままページの開閉、立体表現、アニメーション、サウンドを体験できます。
 
@@ -354,7 +354,7 @@ WEBMCP_EDGE_ORIGIN_TRIAL_TOKEN=対象Origin向けのEdgeトークン
 `build:public` はChrome用トークンがない場合に失敗し、署名、対象Origin、機能名、有効期限を検査します。
 サブドメイン対象とThird-party matchingがOFFであることも確認し、トークンを `<meta http-equiv="origin-trial">` として `dist/index.html` へ組み込みます。
 トークンは配信HTMLから読める公開値ですが期限があるため、ソースへ固定せずビルド環境で更新します。
-公式公開版のトークンは `https://tobidas.9rsgy78c9c.workers.dev` に対して発行します。セルフホスト先が別Originなら、そのOriginを別途Origin Trialへ登録してください。
+公式公開版のトークンは `https://tobidas.jun1228909.workers.dev` に対して発行します。セルフホスト先が別Originなら、そのOriginを別途Origin Trialへ登録してください。
 Chromeの現在のtrialは2026年11月17日に終了予定です。延長や正式提供の状況を確認し、期限前にトークンと案内を更新します。
 
 アプリはドメインのルートで配信する構成です。サブパスへ配置する場合は、

@@ -7,9 +7,9 @@
 <p align="center"><strong>Build and publish interactive web stories that unfold like pop-up books.</strong></p>
 
 <p align="center">
-  <a href="https://tobidas.9rsgy78c9c.workers.dev/">Open the online builder</a>
+  <a href="https://tobidas.jun1228909.workers.dev/">Open the online builder</a>
   ·
-  <a href="https://tobidas.jun1228909.workers.dev/">See a published example</a>
+  <a href="https://tobidas-demo.jun1228909.workers.dev/">See a published example</a>
   ·
   <a href="./README.md">日本語</a>
 </p>
@@ -25,7 +25,7 @@
 tobidas is a local-first browser builder for creating and playing landscape-oriented, pop-up-book-style web stories.
 You author each spread in its fully open state; tobidas derives how its pages and paper parts fold while the book opens and closes.
 
-You can start immediately at [tobidas.9rsgy78c9c.workers.dev](https://tobidas.9rsgy78c9c.workers.dev/).
+You can start immediately at [tobidas.jun1228909.workers.dev](https://tobidas.jun1228909.workers.dev/).
 Project data and imported assets are processed in your browser and are not uploaded to the tobidas server.
 You can also clone this repository and run it locally or deploy it to your own static host.
 
@@ -56,7 +56,7 @@ Whole projects can also be exchanged with **Save → Save as project ZIP** and *
 
 ## Use the online builder
 
-1. Open [tobidas.9rsgy78c9c.workers.dev](https://tobidas.9rsgy78c9c.workers.dev/) in Chrome or Edge.
+1. Open [tobidas.jun1228909.workers.dev](https://tobidas.jun1228909.workers.dev/) in Chrome or Edge.
 2. Choose **Edit picture book**, then **New** to start a project, or choose **Open folder** or **Open project ZIP** under **Open**.
 3. Import assets, choose a basic or custom part in the parts panel on the left, and click faces of the book to place it.
 4. Use **Play** in the upper-right corner to preview the book opening and closing with its animation.
@@ -169,7 +169,7 @@ Tools are registered asynchronously after the page starts. If the list is empty 
 
 | Where tobidas runs | Browser-side enablement | User action |
 | --- | --- | --- |
-| [Public web app](https://tobidas.9rsgy78c9c.workers.dev/) | Embed a WebMCP Origin Trial token issued for the target origin and browser in the served HTML | Chrome or Edge needs no setting when its matching token is embedded; Firefox uses its browser setting |
+| [Public web app](https://tobidas.jun1228909.workers.dev/) | Embed a WebMCP Origin Trial token issued for the target origin and browser in the served HTML | Chrome or Edge needs no setting when its matching token is embedded; Firefox uses its browser setting |
 | Local clone | Enable the browser-specific WebMCP setting listed below in Chrome, Edge, or Firefox | Restart the browser and open `http://localhost:5174/` |
 | Browser or AI environment without WebMCP | Do not use WebMCP | Use the standard builder's semantic DOM, ARIA, and detail actions |
 
@@ -284,7 +284,7 @@ Two publishing formats are available:
 
 ## Sample projects
 
-[See Chasing the Forest Lantern in your browser](https://tobidas.jun1228909.workers.dev/)
+[See Chasing the Forest Lantern in your browser](https://tobidas-demo.jun1228909.workers.dev/)
 — `forest_lantern` exported from tobidas as a single HTML file and published.
 Experience the opening pages, pop-up depth, animation, and sound without installing anything.
 
@@ -354,7 +354,7 @@ WEBMCP_EDGE_ORIGIN_TRIAL_TOKEN=Edge_token_issued_for_this_origin
 `build:public` fails when the Chrome token is absent and validates its signature, origin, feature name, and expiry.
 It also requires subdomain matching and third-party matching to be off, then injects the token as `<meta http-equiv="origin-trial">` in `dist/index.html`.
 The token is a public value visible in served HTML, but it expires, so keep it in the build environment instead of fixing it in source.
-The official deployment registers `https://tobidas.9rsgy78c9c.workers.dev`; another self-hosted origin needs its own registration and token.
+The official deployment registers `https://tobidas.jun1228909.workers.dev`; another self-hosted origin needs its own registration and token.
 The current Chrome trial is scheduled to end on November 17, 2026. Review any extension or stable release and update both the token and guidance before that date.
 
 The app expects to be served at the root of a domain. Hosting it below a subpath requires adjusting

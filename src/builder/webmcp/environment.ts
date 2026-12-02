@@ -1,4 +1,4 @@
-export const TOBIDAS_PUBLIC_ORIGIN = 'https://tobidas.9rsgy78c9c.workers.dev'
+export const TOBIDAS_PUBLIC_ORIGIN = 'https://tobidas.jun1228909.workers.dev'
 
 export type WebMcpHostKind = 'public' | 'local' | 'self-hosted'
 export type WebMcpBrowserKind = 'chrome' | 'edge' | 'firefox' | 'other'

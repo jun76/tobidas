@@ -5,7 +5,7 @@ import { engineHash } from './scripts/lib/engineHash.mjs'
 
 const WEBMCP_ORIGIN_TRIAL_ENV = 'WEBMCP_ORIGIN_TRIAL_TOKEN'
 const WEBMCP_EDGE_ORIGIN_TRIAL_ENV = 'WEBMCP_EDGE_ORIGIN_TRIAL_TOKEN'
-const TOBIDAS_PUBLIC_TOKEN_ORIGIN = 'https://tobidas.9rsgy78c9c.workers.dev:443'
+const TOBIDAS_PUBLIC_TOKEN_ORIGIN = 'https://tobidas.jun1228909.workers.dev:443'
 const CHROME_ORIGIN_TRIAL_PUBLIC_KEY = Buffer.from(
   '7cc4b89a93ba6ee2d0fd031dfb3266c73b72fd543a07511466aa02534e33a115',
   'hex',
